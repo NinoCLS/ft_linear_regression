@@ -18,7 +18,7 @@ def read_thetas():
 
 def read_mileage():
 	try:
-		mileage_input = input("Please enter a mileage: ")
+		mileage_input = input("Please enter a mileage: ").replace(" ", "")
 		mileage = float(mileage_input)
 		if mileage < 0:
 			print("Error: mileage cannot be negative")
