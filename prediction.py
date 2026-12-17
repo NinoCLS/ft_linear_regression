@@ -1,6 +1,9 @@
 import sys
 import math
 
+ORANGE = "\033[38;5;208m"
+RESET = "\033[0m"
+
 def read_thetas():
 	try:
 		with open("thetas.txt", "r") as f:
@@ -42,11 +45,13 @@ def estimate_price(theta0, theta1, mileage):
 def main():
 	thetas = read_thetas()
 	mileage = read_mileage()
+	if thetas[0] == 0 and thetas[1] == 0:
+		print(f"{ORANGE}Warning: model not trained yet, run train.py first{RESET}")
 	price = estimate_price(thetas[0], thetas[1], mileage)
 	if price < 0:
 		print("Warning: mileage too high, the model predicts no value")
 
-	print(format(price, ".2f"))
+	print("Estimated price:", format(price, ".2f"))
 
 if __name__ == "__main__":
 	main()
