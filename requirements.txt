@@ -1,8 +1,2 @@
 matplotlib
 PyQt6
-
-# pour tout installer d'un coup
-pip install -r requirements.txt
-
-# sinon :
-pip3 install --user --break-system-packages -r requirements.txt
