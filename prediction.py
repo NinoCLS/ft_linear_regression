@@ -1,6 +1,5 @@
 import sys
 import math
-# 1: Charger les thetas depuis le fichier ou train les sauvegarde
 
 def read_thetas():
 	try:

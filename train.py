@@ -40,7 +40,7 @@ def read_data():
 def get_mean(values):
 	return sum(values) / len(values)
 
-#calcule l ecart type (cb les kilometrages s eloignent en moyenne de leur moyenne)
+# calcul de l'ecquart type
 def std(values):
 	squares = []
 	mean = get_mean(values)
@@ -58,8 +58,7 @@ def standardize(values, mu, sigma):
 
 
 
-# « gradient_step calcule un pas de descente à partir des erreurs actuelles. En répétant ce pas, les thetas convergent vers la droite des moindres carrés, celle qui minimise l'erreur quadratique moyenne entre les prix prédits et les vrais prix. »
-# learning_rate = taille du pas 
+# « gradient_step calcule un pas de descente à partir des erreurs actuelles.
 def gradient_step(theta0, theta1, mileages, prices, learning_rate):
 	t0_error = 0
 	t1_error = 0
@@ -79,7 +78,7 @@ def gradient_step(theta0, theta1, mileages, prices, learning_rate):
 	return tmp0, tmp1
 
 
-# verifie que l erreur baisse pendant l entrainement 
+# verifie que l'erreur baisse pendant l entrainement 
 def compute_mse(theta0, theta1, mileages, prices):
 	sum_squared_errors = 0
 
