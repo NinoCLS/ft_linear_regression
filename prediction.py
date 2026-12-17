@@ -44,6 +44,9 @@ def main():
 	thetas = read_thetas()
 	mileage = read_mileage()
 	price = estimate_price(thetas[0], thetas[1], mileage)
+	if price < 0:
+		print("Warning: mileage too high, the model predicts no value")
+
 	print(format(price, ".2f"))
 
 if __name__ == "__main__":
